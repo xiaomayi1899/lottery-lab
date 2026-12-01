@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T22:15:54.212Z",
+ "updatedAt": "2026-12-01T05:01:28.095Z",
  "games": {
   "ssq": {
    "records": [
@@ -11031,7 +11031,7 @@
       ]
      }
     },
-    "lockedAt": "2026-11-29T22:15:54.212Z"
+    "lockedAt": "2026-12-01T05:01:28.095Z"
    },
    "stats": {
     "n": 200,
@@ -11044,6 +11044,48 @@
   },
   "dlt": {
    "records": [
+    {
+     "issue": "26137",
+     "date": "2026-11-30",
+     "zones": {
+      "front": {
+       "label": "前区",
+       "numbers": [
+        2,
+        21,
+        22,
+        24,
+        25
+       ],
+       "actual": [
+        1,
+        6,
+        10,
+        17,
+        26
+       ],
+       "hits": 0,
+       "pick": 5
+      },
+      "back": {
+       "label": "后区",
+       "numbers": [
+        9,
+        12
+       ],
+       "actual": [
+        2,
+        5
+       ],
+       "hits": 0,
+       "pick": 2
+      }
+     },
+     "totalHits": 0,
+     "totalPick": 7,
+     "lockedAt": "2026-11-29T22:15:54.212Z",
+     "recordedAt": "2026-12-01T05:01:28.095Z"
+    },
     {
      "issue": "26136",
      "date": "2026-11-28",
@@ -21936,81 +21978,26 @@
      "totalPick": 7,
      "backfilled": true,
      "recordedAt": "2026-11-19T05:23:40.547Z"
-    },
-    {
-     "issue": "25087",
-     "date": "2025-08-02",
-     "zones": {
-      "front": {
-       "label": "前区",
-       "numbers": [
-        4,
-        12,
-        18,
-        22,
-        34
-       ],
-       "alt": [
-        2,
-        20,
-        27,
-        30,
-        31
-       ],
-       "actual": [
-        5,
-        13,
-        14,
-        16,
-        20
-       ],
-       "hits": 0,
-       "altHits": 1,
-       "pick": 5
-      },
-      "back": {
-       "label": "后区",
-       "numbers": [
-        1,
-        4
-       ],
-       "alt": [
-        8,
-        11
-       ],
-       "actual": [
-        3,
-        8
-       ],
-       "hits": 0,
-       "altHits": 1,
-       "pick": 2
-      }
-     },
-     "totalHits": 0,
-     "totalPick": 7,
-     "backfilled": true,
-     "recordedAt": "2026-11-19T05:23:40.547Z"
     }
    ],
    "pending": {
-    "issue": "26137",
-    "basedOn": "26136",
+    "issue": "26138",
+    "basedOn": "26137",
     "zones": {
      "front": {
       "numbers": [
-       2,
+       1,
        21,
        22,
        24,
        25
       ],
       "alt": [
+       2,
+       3,
        5,
        10,
-       12,
-       14,
-       23
+       12
       ],
       "pick": 5,
       "label": "前区",
@@ -22022,24 +22009,24 @@
         "votes": 15
        },
        {
-        "n": 2,
-        "weight": 2.4,
-        "votes": 11
-       },
-       {
-        "n": 25,
+        "n": 24,
         "weight": 2.2,
         "votes": 10
        },
        {
         "n": 22,
-        "weight": 2,
-        "votes": 6
+        "weight": 2.2,
+        "votes": 9
        },
        {
-        "n": 24,
-        "weight": 1.7,
-        "votes": 16
+        "n": 25,
+        "weight": 2.1,
+        "votes": 9
+       },
+       {
+        "n": 1,
+        "weight": 2.1,
+        "votes": 24
        }
       ]
      },
@@ -22050,41 +22037,41 @@
       ],
       "alt": [
        4,
-       5
+       8
       ],
       "pick": 2,
       "label": "后区",
       "formulaCount": 84,
       "top": [
        {
-        "n": 9,
-        "weight": 3.2,
-        "votes": 15
+        "n": 12,
+        "weight": 3.4,
+        "votes": 18
        },
        {
-        "n": 12,
-        "weight": 3,
-        "votes": 13
+        "n": 9,
+        "weight": 3.1,
+        "votes": 14
+       },
+       {
+        "n": 6,
+        "weight": 2.2,
+        "votes": 10
        },
        {
         "n": 4,
         "weight": 2.1,
-        "votes": 6
-       },
-       {
-        "n": 7,
-        "weight": 2,
         "votes": 7
        },
        {
-        "n": 6,
+        "n": 1,
         "weight": 1.8,
         "votes": 6
        }
       ]
      }
     },
-    "lockedAt": "2026-11-29T22:15:54.212Z"
+    "lockedAt": "2026-12-01T05:01:28.095Z"
    },
    "stats": {
     "n": 200,
@@ -22092,11 +22079,54 @@
     "randomExpect": 1.048,
     "diff": -0.033,
     "z": -0.48,
-    "altAvg": 0.955
+    "altAvg": 0.945
    }
   },
   "fc3d": {
    "records": [
+    {
+     "issue": "2026320",
+     "date": "2026-11-30",
+     "zones": {
+      "hundreds": {
+       "label": "百位",
+       "numbers": [
+        9
+       ],
+       "actual": [
+        3
+       ],
+       "hits": 0,
+       "pick": 1
+      },
+      "tens": {
+       "label": "十位",
+       "numbers": [
+        7
+       ],
+       "actual": [
+        7
+       ],
+       "hits": 1,
+       "pick": 1
+      },
+      "units": {
+       "label": "个位",
+       "numbers": [
+        6
+       ],
+       "actual": [
+        0
+       ],
+       "hits": 0,
+       "pick": 1
+      }
+     },
+     "totalHits": 1,
+     "totalPick": 3,
+     "lockedAt": "2026-11-29T22:15:54.212Z",
+     "recordedAt": "2026-12-01T05:01:28.095Z"
+    },
     {
      "issue": "2026319",
      "date": "2026-11-29",
@@ -32909,100 +32939,45 @@
      "totalPick": 3,
      "backfilled": true,
      "recordedAt": "2026-11-19T05:23:40.547Z"
-    },
-    {
-     "issue": "2026120",
-     "date": "2026-05-10",
-     "zones": {
-      "hundreds": {
-       "label": "百位",
-       "numbers": [
-        8
-       ],
-       "alt": [
-        4
-       ],
-       "actual": [
-        7
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      },
-      "tens": {
-       "label": "十位",
-       "numbers": [
-        5
-       ],
-       "alt": [
-        1
-       ],
-       "actual": [
-        3
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      },
-      "units": {
-       "label": "个位",
-       "numbers": [
-        2
-       ],
-       "alt": [
-        9
-       ],
-       "actual": [
-        4
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      }
-     },
-     "totalHits": 0,
-     "totalPick": 3,
-     "backfilled": true,
-     "recordedAt": "2026-11-19T05:23:40.547Z"
     }
    ],
    "pending": {
-    "issue": "2026320",
-    "basedOn": "2026319",
+    "issue": "2026321",
+    "basedOn": "2026320",
     "zones": {
      "hundreds": {
       "numbers": [
-       9
+       4
       ],
       "alt": [
-       4
+       8
       ],
       "pick": 1,
       "label": "百位",
       "formulaCount": 9,
       "top": [
        {
-        "n": 9,
-        "weight": 0.8,
-        "votes": 3
-       },
-       {
-        "n": 3,
+        "n": 4,
         "weight": 0.7,
         "votes": 2
        },
        {
         "n": 1,
-        "weight": 0.7,
+        "weight": 0.6,
         "votes": 2
        },
        {
-        "n": 4,
-        "weight": 0.5,
+        "n": 9,
+        "weight": 0.6,
+        "votes": 2
+       },
+       {
+        "n": 8,
+        "weight": 0.6,
         "votes": 1
        },
        {
-        "n": 0,
+        "n": 3,
         "weight": 0.5,
         "votes": 1
        }
@@ -33010,7 +32985,7 @@
      },
      "tens": {
       "numbers": [
-       7
+       9
       ],
       "alt": [
        5
@@ -33020,9 +32995,9 @@
       "formulaCount": 11,
       "top": [
        {
-        "n": 7,
-        "weight": 1,
-        "votes": 5
+        "n": 9,
+        "weight": 1.1,
+        "votes": 4
        },
        {
         "n": 0,
@@ -33031,7 +33006,7 @@
        },
        {
         "n": 5,
-        "weight": 0.7,
+        "weight": 0.6,
         "votes": 2
        },
        {
@@ -33040,9 +33015,9 @@
         "votes": 1
        },
        {
-        "n": 1,
-        "weight": 0,
-        "votes": 0
+        "n": 7,
+        "weight": 0.5,
+        "votes": 1
        }
       ]
      },
@@ -33059,45 +33034,94 @@
       "top": [
        {
         "n": 6,
-        "weight": 1.1,
+        "weight": 1,
         "votes": 5
        },
        {
-        "n": 9,
+        "n": 3,
         "weight": 0.7,
         "votes": 2
        },
        {
-        "n": 4,
+        "n": 1,
         "weight": 0.6,
+        "votes": 1
+       },
+       {
+        "n": 4,
+        "weight": 0.5,
         "votes": 1
        },
        {
         "n": 2,
         "weight": 0.5,
         "votes": 1
-       },
-       {
-        "n": 3,
-        "weight": 0.5,
-        "votes": 1
        }
       ]
      }
     },
-    "lockedAt": "2026-11-29T22:15:54.212Z"
+    "lockedAt": "2026-12-01T05:01:28.095Z"
    },
    "stats": {
     "n": 200,
-    "avgHit": 0.295,
+    "avgHit": 0.3,
     "randomExpect": 0.3,
-    "diff": -0.005,
-    "z": -0.14,
+    "diff": 0,
+    "z": 0,
     "altAvg": 0.29
    }
   },
   "kl8": {
    "records": [
+    {
+     "issue": "2026320",
+     "date": "2026-11-30",
+     "zones": {
+      "main": {
+       "label": "号码",
+       "numbers": [
+        4,
+        14,
+        24,
+        25,
+        35,
+        38,
+        44,
+        49,
+        65,
+        69
+       ],
+       "actual": [
+        4,
+        5,
+        6,
+        8,
+        14,
+        22,
+        24,
+        31,
+        32,
+        40,
+        44,
+        45,
+        46,
+        47,
+        48,
+        53,
+        56,
+        75,
+        77,
+        78
+       ],
+       "hits": 4,
+       "pick": 10
+      }
+     },
+     "totalHits": 4,
+     "totalPick": 10,
+     "lockedAt": "2026-11-29T22:15:54.212Z",
+     "recordedAt": "2026-12-01T05:01:28.095Z"
+    },
     {
      "issue": "2026319",
      "date": "2026-11-29",
@@ -45292,96 +45316,34 @@
      "totalPick": 10,
      "backfilled": true,
      "recordedAt": "2026-11-19T05:23:40.547Z"
-    },
-    {
-     "issue": "2026120",
-     "date": "2026-05-10",
-     "zones": {
-      "main": {
-       "label": "号码",
-       "numbers": [
-        13,
-        30,
-        33,
-        37,
-        39,
-        46,
-        63,
-        69,
-        73,
-        75
-       ],
-       "alt": [
-        1,
-        12,
-        18,
-        27,
-        41,
-        53,
-        57,
-        66,
-        76,
-        78
-       ],
-       "actual": [
-        2,
-        3,
-        6,
-        10,
-        16,
-        21,
-        35,
-        37,
-        43,
-        45,
-        52,
-        54,
-        57,
-        63,
-        67,
-        68,
-        70,
-        76,
-        78,
-        80
-       ],
-       "hits": 2,
-       "altHits": 3,
-       "pick": 10
-      }
-     },
-     "totalHits": 2,
-     "totalPick": 10,
-     "backfilled": true,
-     "recordedAt": "2026-11-19T05:23:40.547Z"
     }
    ],
    "pending": {
-    "issue": "2026320",
-    "basedOn": "2026319",
+    "issue": "2026321",
+    "basedOn": "2026320",
     "zones": {
      "main": {
       "numbers": [
-       4,
+       2,
+       9,
        14,
-       24,
        25,
        35,
        38,
+       39,
        44,
-       49,
        65,
-       69
+       71
       ],
       "alt": [
        1,
-       9,
-       17,
-       37,
-       39,
+       2,
+       14,
+       34,
+       40,
+       44,
        48,
-       52,
-       60,
+       53,
        62,
        77
       ],
@@ -45395,41 +45357,106 @@
         "votes": 7
        },
        {
-        "n": 35,
+        "n": 2,
+        "weight": 1.7,
+        "votes": 4
+       },
+       {
+        "n": 44,
         "weight": 1.6,
-        "votes": 3
+        "votes": 5
        },
        {
         "n": 25,
-        "weight": 1.4,
-        "votes": 3
+        "weight": 1.6,
+        "votes": 4
        },
        {
-        "n": 24,
-        "weight": 1.3,
+        "n": 35,
+        "weight": 1.2,
         "votes": 2
-       },
-       {
-        "n": 4,
-        "weight": 1.3,
-        "votes": 3
        }
       ]
      }
     },
-    "lockedAt": "2026-11-29T22:15:54.212Z"
+    "lockedAt": "2026-12-01T05:01:28.095Z"
    },
    "stats": {
     "n": 200,
-    "avgHit": 2.49,
+    "avgHit": 2.5,
     "randomExpect": 2.5,
-    "diff": -0.01,
-    "z": -0.09,
-    "altAvg": 2.375
+    "diff": 0,
+    "z": 0,
+    "altAvg": 2.36
    }
   },
   "pl5": {
    "records": [
+    {
+     "issue": "26320",
+     "date": "2026-11-30",
+     "zones": {
+      "pos1": {
+       "label": "万位",
+       "numbers": [
+        2
+       ],
+       "actual": [
+        9
+       ],
+       "hits": 0,
+       "pick": 1
+      },
+      "pos2": {
+       "label": "千位",
+       "numbers": [
+        1
+       ],
+       "actual": [
+        5
+       ],
+       "hits": 0,
+       "pick": 1
+      },
+      "pos3": {
+       "label": "百位",
+       "numbers": [
+        3
+       ],
+       "actual": [
+        7
+       ],
+       "hits": 0,
+       "pick": 1
+      },
+      "pos4": {
+       "label": "十位",
+       "numbers": [
+        4
+       ],
+       "actual": [
+        0
+       ],
+       "hits": 0,
+       "pick": 1
+      },
+      "pos5": {
+       "label": "个位",
+       "numbers": [
+        5
+       ],
+       "actual": [
+        2
+       ],
+       "hits": 0,
+       "pick": 1
+      }
+     },
+     "totalHits": 0,
+     "totalPick": 5,
+     "lockedAt": "2026-11-29T22:15:54.212Z",
+     "recordedAt": "2026-12-01T05:01:28.095Z"
+    },
     {
      "issue": "26319",
      "date": "2026-11-29",
@@ -62124,103 +62151,18 @@
      "totalPick": 5,
      "backfilled": true,
      "recordedAt": "2026-11-19T05:23:40.547Z"
-    },
-    {
-     "issue": "26120",
-     "date": "2026-05-10",
-     "zones": {
-      "pos1": {
-       "label": "万位",
-       "numbers": [
-        5
-       ],
-       "alt": [
-        2
-       ],
-       "actual": [
-        2
-       ],
-       "hits": 0,
-       "altHits": 1,
-       "pick": 1
-      },
-      "pos2": {
-       "label": "千位",
-       "numbers": [
-        6
-       ],
-       "alt": [
-        2
-       ],
-       "actual": [
-        9
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      },
-      "pos3": {
-       "label": "百位",
-       "numbers": [
-        9
-       ],
-       "alt": [
-        2
-       ],
-       "actual": [
-        6
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      },
-      "pos4": {
-       "label": "十位",
-       "numbers": [
-        5
-       ],
-       "alt": [
-        2
-       ],
-       "actual": [
-        4
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      },
-      "pos5": {
-       "label": "个位",
-       "numbers": [
-        7
-       ],
-       "alt": [
-        3
-       ],
-       "actual": [
-        8
-       ],
-       "hits": 0,
-       "altHits": 0,
-       "pick": 1
-      }
-     },
-     "totalHits": 0,
-     "totalPick": 5,
-     "backfilled": true,
-     "recordedAt": "2026-11-19T05:23:40.547Z"
     }
    ],
    "pending": {
-    "issue": "26320",
-    "basedOn": "26319",
+    "issue": "26321",
+    "basedOn": "26320",
     "zones": {
      "pos1": {
       "numbers": [
        2
       ],
       "alt": [
-       0
+       9
       ],
       "pick": 1,
       "label": "万位",
@@ -62237,18 +62179,18 @@
         "votes": 4
        },
        {
-        "n": 0,
-        "weight": 0.9,
+        "n": 7,
+        "weight": 1,
         "votes": 3
        },
        {
-        "n": 7,
+        "n": 9,
         "weight": 0.8,
         "votes": 2
        },
        {
-        "n": 5,
-        "weight": 0.8,
+        "n": 8,
+        "weight": 0.7,
         "votes": 2
        }
       ]
@@ -62258,7 +62200,7 @@
        1
       ],
       "alt": [
-       2
+       4
       ],
       "pick": 1,
       "label": "千位",
@@ -62275,19 +62217,19 @@
         "votes": 3
        },
        {
-        "n": 7,
+        "n": 4,
         "weight": 0.8,
         "votes": 3
        },
        {
-        "n": 4,
-        "weight": 0.6,
+        "n": 5,
+        "weight": 0.7,
         "votes": 2
        },
        {
-        "n": 0,
-        "weight": 0.6,
-        "votes": 1
+        "n": 7,
+        "weight": 0.7,
+        "votes": 2
        }
       ]
      },
@@ -62296,7 +62238,7 @@
        3
       ],
       "alt": [
-       2
+       5
       ],
       "pick": 1,
       "label": "百位",
@@ -62304,26 +62246,26 @@
       "top": [
        {
         "n": 3,
-        "weight": 0.9,
-        "votes": 2
+        "weight": 0.6,
+        "votes": 1
+       },
+       {
+        "n": 6,
+        "weight": 0.6,
+        "votes": 1
+       },
+       {
+        "n": 1,
+        "weight": 0.6,
+        "votes": 1
        },
        {
         "n": 5,
-        "weight": 0.7,
-        "votes": 2
-       },
-       {
-        "n": 2,
-        "weight": 0.7,
-        "votes": 2
-       },
-       {
-        "n": 7,
         "weight": 0.5,
         "votes": 1
        },
        {
-        "n": 9,
+        "n": 8,
         "weight": 0.5,
         "votes": 1
        }
@@ -62331,39 +62273,39 @@
      },
      "pos4": {
       "numbers": [
-       4
+       3
       ],
       "alt": [
-       3
+       4
       ],
       "pick": 1,
       "label": "十位",
       "formulaCount": 11,
       "top": [
        {
+        "n": 3,
+        "weight": 1.2,
+        "votes": 6
+       },
+       {
         "n": 4,
         "weight": 1.1,
         "votes": 3
        },
        {
-        "n": 3,
-        "weight": 1,
-        "votes": 4
-       },
-       {
         "n": 8,
-        "weight": 0.8,
-        "votes": 2
-       },
-       {
-        "n": 6,
-        "weight": 0.4,
+        "weight": 0.6,
         "votes": 1
        },
        {
         "n": 1,
         "weight": 0.4,
         "votes": 1
+       },
+       {
+        "n": 0,
+        "weight": 0,
+        "votes": 0
        }
       ]
      },
@@ -62372,7 +62314,7 @@
        5
       ],
       "alt": [
-       7
+       2
       ],
       "pick": 1,
       "label": "个位",
@@ -62380,33 +62322,33 @@
       "top": [
        {
         "n": 5,
-        "weight": 1,
-        "votes": 4
+        "weight": 1.1,
+        "votes": 5
        },
        {
         "n": 7,
-        "weight": 0.9,
-        "votes": 3
-       },
-       {
-        "n": 0,
-        "weight": 0.8,
-        "votes": 2
-       },
-       {
-        "n": 8,
         "weight": 0.7,
         "votes": 2
        },
        {
+        "n": 0,
+        "weight": 0.6,
+        "votes": 1
+       },
+       {
         "n": 3,
-        "weight": 0,
-        "votes": 0
+        "weight": 0.5,
+        "votes": 1
+       },
+       {
+        "n": 2,
+        "weight": 0.5,
+        "votes": 1
        }
       ]
      }
     },
-    "lockedAt": "2026-11-29T22:15:54.212Z"
+    "lockedAt": "2026-12-01T05:01:28.095Z"
    },
    "stats": {
     "n": 200,
@@ -62414,7 +62356,7 @@
     "randomExpect": 0.5,
     "diff": 0,
     "z": 0,
-    "altAvg": 0.52
+    "altAvg": 0.515
    }
   }
  }
